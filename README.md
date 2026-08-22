@@ -2,7 +2,7 @@
 
 專注於實用型 AI 輔助工程、自動化與開源可靠性工作。
 
-我建立重視可重現性、隱私、測試與明確操作邊界的工具及工作流程，特別關注 Python、JavaScript、Windows／WSL、資料工程與 AI Agent 系統。
+我建立重視可重現性、隱私、測試與明確操作邊界的工具及工作流程，特別關注 Windows／WSL 自動化、資料工程與 AI Agent 系統。
 
 *I build practical AI-assisted engineering tools and workflows with an emphasis on reproducibility, privacy, testing, and clear operational boundaries.*
 
@@ -10,7 +10,6 @@
 
 | 專案 | 展示能力 |
 |---|---|
-| [Hermes Update Status Dashboard](https://github.com/pxxD1998/hermes-update-status-dashboard) | 唯讀的 Hermes Agent Dashboard Plugin，具備雙語介面、邊界明確的狀態回報、測試、安全文件，以及安裝與更新說明。 |
 | [Taiwan Monthly Revenue Data Workflow](https://github.com/pxxD1998/hma-tw-monthly-revenue-db) | 適合作品集公開的 Python 資料工程流程，包含 Schema 文件、Windows 執行器、可重現處理程序，並刻意分開公開程式與私人完整資料快照。 |
 | [Quote Generator](https://github.com/pxxD1998/ecoco-ai-quote-tool-20260702) | 可部署的繁中報價工具，使用 HTML、CSS 與 JavaScript，支援計算、本機歷史紀錄、列印為 PDF，以及公開的 GitHub Pages Demo。 |
 
@@ -45,4 +44,4 @@
 
 ## 目前興趣 Current Interests
 
-Python · JavaScript · GitHub 工作流程 · Windows／WSL 自動化 · 資料工程 · AI Agent 工具 · 可靠性與測試隔離
+GitHub 工作流程 · Windows／WSL 自動化 · 資料工程 · AI Agent 工具 · 可靠性與測試隔離
