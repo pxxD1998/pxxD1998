@@ -6,16 +6,20 @@
 
 *I build practical AI-assisted engineering tools and workflows with an emphasis on reproducibility, privacy, testing, and clear operational boundaries.*
 
+兩個可以直接打開來玩的：[PC Build Planner](https://pxxd1998.github.io/pc-build-planner/)（台灣 PC 零件選購與估價）、[繁中報價工具](https://pxxd1998.github.io/ecoco-ai-quote-tool-20260702/)（計算、本機歷史、列印 PDF）
+
+目前開放軟體工程與 IT 職缺。聯絡：GitHub [@pxxD1998](https://github.com/pxxD1998)（issue 或 discussion 都可以）。
+
 ## 精選專案 Selected Projects
 
 <!-- AUTO:PROJECTS START -->
-| 專案 Project | 說明 What it does | 語言 Stack | 最後推送 Last push |
-|---|---|---|---|
-| [pc-build-planner](https://github.com/pxxD1998/pc-build-planner) | 台灣 PC 零件選購與估價的瀏覽器端規劃工具，以 GitHub Actions 定時更新資料並部署到 GitHub Pages。 | JavaScript | 2026-10-21 |
-| [hma-llm-benchmark](https://github.com/pxxD1998/hma-llm-benchmark) | 固定測試框架的 Hermes Agent 基準測試，比較不同 LLM provider、模型與推理設定的表現，附可執行的 Docker 驗證器。 | Python | 2026-08-13 |
-| [ecoco-ai-quote-tool-20260702](https://github.com/pxxD1998/ecoco-ai-quote-tool-20260702) | 可部署的繁中報價工具，使用 HTML、CSS 與 JavaScript，支援計算、本機歷史紀錄、列印為 PDF，以及公開的 GitHub Pages Demo。 | JavaScript | 2026-07-26 |
-| [hermes-update-status-dashboard](https://github.com/pxxD1998/hermes-update-status-dashboard) | 唯讀的 Hermes Agent Dashboard 外掛，顯示更新狀態、commit 分類與有界範圍的進度解析。 | Python | 2026-07-23 |
-| [hma-tw-monthly-revenue-db](https://github.com/pxxD1998/hma-tw-monthly-revenue-db) | 適合作品集公開的 Python 資料工程流程，包含 Schema 文件、Windows 執行器、可重現處理程序，並刻意分開公開程式與私人完整資料快照。 | Python | 2026-06-17 |
+| 專案 Project | 說明 What it does | Demo | 語言 Stack | 最後推送 Last push |
+|---|---|---|---|---|
+| [pc-build-planner](https://github.com/pxxD1998/pc-build-planner) | 台灣 PC 零件選購與估價的瀏覽器端規劃工具，以 GitHub Actions 定時更新資料並部署到 GitHub Pages。 | [Demo](https://pxxd1998.github.io/pc-build-planner/) | JavaScript | 2026-10-21 |
+| [hma-llm-benchmark](https://github.com/pxxD1998/hma-llm-benchmark) | 固定測試框架的 Hermes Agent 基準測試，比較不同 LLM provider、模型與推理設定的表現，附可執行的 Docker 驗證器。 | — | Python | 2026-08-13 |
+| [ecoco-ai-quote-tool-20260702](https://github.com/pxxD1998/ecoco-ai-quote-tool-20260702) | 可部署的繁中報價工具，使用 HTML、CSS 與 JavaScript，支援計算、本機歷史紀錄、列印為 PDF，以及公開的 GitHub Pages Demo。 | [Demo](https://pxxd1998.github.io/ecoco-ai-quote-tool-20260702/) | JavaScript | 2026-07-26 |
+| [hermes-update-status-dashboard](https://github.com/pxxD1998/hermes-update-status-dashboard) | 唯讀的 Hermes Agent Dashboard 外掛，顯示更新狀態、commit 分類與有界範圍的進度解析。 | — | Python | 2026-07-23 |
+| [hma-tw-monthly-revenue-db](https://github.com/pxxD1998/hma-tw-monthly-revenue-db) | 適合作品集公開的 Python 資料工程流程，包含 Schema 文件、Windows 執行器、可重現處理程序，並刻意分開公開程式與私人完整資料快照。 | — | Python | 2026-06-17 |
 <!-- AUTO:PROJECTS END -->
 
 ## 開源貢獻 Open-source Contributions
@@ -46,6 +50,9 @@
 ### 目前仍開啟的投稿 Open Submissions
 
 <!-- AUTO:OPEN START -->
+<details>
+<summary>目前開啟 11 筆上游 PR（點開）</summary>
+
 *目前開啟 11 筆 · Open upstream PRs 11*
 
 - [nesquena/hermes-webui#9334](https://github.com/nesquena/hermes-webui/pull/9334) — fix(composer): keep typed input with its own chat across a New Chat handoff (opened 2026-11-24)
@@ -59,6 +66,8 @@
 - [nesquena/hermes-webui#7824](https://github.com/nesquena/hermes-webui/pull/7824) — feat(sidebar): middle-click the + opens a new conversation in a background tab (opened 2026-09-25)
 - [NousResearch/hermes-agent#82451](https://github.com/NousResearch/hermes-agent/pull/82451) — fix(compression): prevent no-op compression with legacy SessionDB (opened 2026-08-09)
 - [nesquena/hermes-webui#6423](https://github.com/nesquena/hermes-webui/pull/6423) — fix(composer): isolate staged input across new sessions (opened 2026-07-22)
+
+</details>
 <!-- AUTO:OPEN END -->
 
 ## 工作原則 Working Principles
@@ -73,5 +82,5 @@
 GitHub 工作流程 · Windows／WSL 自動化 · 資料工程 · AI Agent 工具 · 可靠性與測試隔離
 
 <!-- AUTO:FOOTER START -->
-*Last refreshed: 2026-12-11 20:42（UTC+8）· 本頁清單由 [GitHub Actions](https://github.com/pxxD1998/pxxD1998/actions/workflows/refresh-profile.yml) 每日自動更新*
+*Last refreshed: 2026-12-11 22:04（UTC+8）· 本頁清單由 [GitHub Actions](https://github.com/pxxD1998/pxxD1998/actions/workflows/refresh-profile.yml) 每日自動更新*
 <!-- AUTO:FOOTER END -->

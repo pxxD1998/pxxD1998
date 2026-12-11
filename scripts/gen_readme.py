@@ -105,15 +105,17 @@ def build_projects():
     repos = [r for r in repos if not r.get("fork") and r.get("name") != PROFILE_REPO]
     repos.sort(key=lambda r: r.get("pushed_at") or "", reverse=True)
     lines = [
-        "| 專案 Project | 說明 What it does | 語言 Stack | 最後推送 Last push |",
-        "|---|---|---|---|",
+        "| 專案 Project | 說明 What it does | Demo | 語言 Stack | 最後推送 Last push |",
+        "|---|---|---|---|---|",
     ]
     for repo in repos:
         name = repo["name"]
         desc = DESCRIPTIONS_ZH.get(name) or md_escape(repo.get("description")) or "—"
         stack = md_escape(repo.get("language")) or "—"
+        homepage = (repo.get("homepage") or "").strip()
+        demo = f"[Demo]({homepage})" if homepage.startswith("http") else "—"
         lines.append(
-            f"| [{name}]({repo['html_url']}) | {desc} | {stack} | {short_date(repo.get('pushed_at'))} |"
+            f"| [{name}]({repo['html_url']}) | {desc} | {demo} | {stack} | {short_date(repo.get('pushed_at'))} |"
         )
     return "\n".join(lines)
 
@@ -159,7 +161,13 @@ def build_open():
     prs = upstream_prs("open")
     prs.sort(key=lambda p: p.get("created_at") or "", reverse=True)
     shown = prs[:OPEN_LIMIT]
-    lines = [f"*目前開啟 {len(prs)} 筆 · Open upstream PRs {len(prs)}*", ""]
+    lines = [
+        "<details>",
+        f"<summary>目前開啟 {len(prs)} 筆上游 PR（點開）</summary>",
+        "",
+        f"*目前開啟 {len(prs)} 筆 · Open upstream PRs {len(prs)}*",
+        "",
+    ]
     for pr in shown:
         lines.append(
             "- [{repo}#{num}]({url}) — {title} (opened {date})".format(
@@ -175,6 +183,7 @@ def build_open():
             f"- ……其餘 {len(prs) - len(shown)} 筆見 "
             f"[GitHub 查詢](https://github.com/search?q=author%3A{OWNER}+is%3Aopen&type=pullrequests)。"
         )
+    lines.extend(["", "</details>"])
     return "\n".join(lines)
 
 
@@ -196,19 +205,42 @@ def replace_block(text, name, body):
     return pattern.sub(lambda m: f"{start}\n{body}\n{end}", text, count=1)
 
 
+def _block_body(text, name):
+    pattern = re.compile(
+        re.escape(f"<!-- AUTO:{name} START -->")
+        + r"\n(.*?)\n"
+        + re.escape(f"<!-- AUTO:{name} END -->"),
+        re.S,
+    )
+    found = pattern.findall(text)
+    return found[0] if len(found) == 1 else None
+
+
 def main():
     try:
         with open(README_PATH, encoding="utf-8") as fh:
             text = fh.read()
-        text = replace_block(text, "PROJECTS", build_projects())
-        text = replace_block(text, "MERGED", build_merged())
-        text = replace_block(text, "OPEN", build_open())
+
+        bodies = {
+            "PROJECTS": build_projects(),
+            "MERGED": build_merged(),
+            "OPEN": build_open(),
+        }
+        changed = [
+            name for name, body in bodies.items() if _block_body(text, name) != body
+        ]
+        if not changed:
+            print("README unchanged; footer timestamp left as is.")
+            return
+
+        for name, body in bodies.items():
+            text = replace_block(text, name, body)
         text = replace_block(text, "FOOTER", build_footer())
         with open(README_PATH, "w", encoding="utf-8", newline="\n") as fh:
             fh.write(text)
     except Exception as exc:  # surface the failure in the Actions log
         sys.exit(f"refresh failed: {exc!r}")
-    print(f"README regenerated at {README_PATH}")
+    print(f"README regenerated at {README_PATH} (changed: {', '.join(changed)})")
 
 
 if __name__ == "__main__":
