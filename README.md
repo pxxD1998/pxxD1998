@@ -8,19 +8,35 @@
 
 ## 精選專案 Selected Projects
 
-| 專案 | 展示能力 |
-|---|---|
-| [Taiwan Monthly Revenue Data Workflow](https://github.com/pxxD1998/hma-tw-monthly-revenue-db) | 適合作品集公開的 Python 資料工程流程，包含 Schema 文件、Windows 執行器、可重現處理程序，並刻意分開公開程式與私人完整資料快照。 |
-| [Quote Generator](https://github.com/pxxD1998/ecoco-ai-quote-tool-20260702) | 可部署的繁中報價工具，使用 HTML、CSS 與 JavaScript，支援計算、本機歷史紀錄、列印為 PDF，以及公開的 GitHub Pages Demo。 |
+<!-- AUTO:PROJECTS START -->
+| 專案 Project | 說明 What it does | 語言 Stack | 最後推送 Last push |
+|---|---|---|---|
+| [pc-build-planner](https://github.com/pxxD1998/pc-build-planner) | 台灣 PC 零件選購與估價的瀏覽器端規劃工具，以 GitHub Actions 定時更新資料並部署到 GitHub Pages。 | JavaScript | 2026-10-21 |
+| [hma-llm-benchmark](https://github.com/pxxD1998/hma-llm-benchmark) | 固定測試框架的 Hermes Agent 基準測試，比較不同 LLM provider、模型與推理設定的表現，附可執行的 Docker 驗證器。 | Python | 2026-08-13 |
+| [ecoco-ai-quote-tool-20260702](https://github.com/pxxD1998/ecoco-ai-quote-tool-20260702) | 可部署的繁中報價工具，使用 HTML、CSS 與 JavaScript，支援計算、本機歷史紀錄、列印為 PDF，以及公開的 GitHub Pages Demo。 | JavaScript | 2026-07-26 |
+| [hermes-update-status-dashboard](https://github.com/pxxD1998/hermes-update-status-dashboard) | 唯讀的 Hermes Agent Dashboard 外掛，顯示更新狀態、commit 分類與有界範圍的進度解析。 | Python | 2026-07-23 |
+| [hma-tw-monthly-revenue-db](https://github.com/pxxD1998/hma-tw-monthly-revenue-db) | 適合作品集公開的 Python 資料工程流程，包含 Schema 文件、Windows 執行器、可重現處理程序，並刻意分開公開程式與私人完整資料快照。 | Python | 2026-06-17 |
+<!-- AUTO:PROJECTS END -->
 
 ## 開源貢獻 Open-source Contributions
 
 ### 已直接合併至上游 Merged Upstream
 
-- [nesquena/hermes-webui#6621](https://github.com/nesquena/hermes-webui/pull/6621) — 修正載入 Session 後第一次按 **Jump to response** 時，被過期的置底回呼重新拉回最下方的問題。
-- [nesquena/hermes-webui#6307](https://github.com/nesquena/hermes-webui/pull/6307) — 讓過期 Session 的工作區復原先持久綁定至單一權威根目錄，避免 UI 與後續檔案操作使用不同的備援位置。
-- [nesquena/hermes-webui#6092](https://github.com/nesquena/hermes-webui/pull/6092) — 在原始碼更新後加入過期 Agent Runtime 阻擋機制，同時保留本機、Gateway、背景工作與優雅降級行為。
-- [nesquena/hermes-webui#5926](https://github.com/nesquena/hermes-webui/pull/5926) — 刪除父 Session 時安全連帶刪除其委派 Subagent，同時保留無關或關係不明的 Session lineage。
+<!-- AUTO:MERGED START -->
+*已合併 11 筆 · Merged upstream 11 PRs · newest first*
+
+- [nesquena/hermes-webui#9027](https://github.com/nesquena/hermes-webui/pull/9027) — fix(sessions): surface the reason New Chat could not create a session (merged 2026-11-13)
+- [nesquena/hermes-webui#7254](https://github.com/nesquena/hermes-webui/pull/7254) — fix(ui): show actionable media preview errors (merged 2026-10-17)
+- [nesquena/hermes-webui#6713](https://github.com/nesquena/hermes-webui/pull/6713) — fix(sessions): keep project picker within viewport (merged 2026-10-17)
+- [nesquena/hermes-webui#8058](https://github.com/nesquena/hermes-webui/pull/8058) — fix(updates): clear stale Agent recovery buttons once the conflict or lock is resolved (follow-up to #8040) (merged 2026-10-06)
+- [nesquena/hermes-webui#7979](https://github.com/nesquena/hermes-webui/pull/7979) — fix(renderer): end autolink URLs at CJK punctuation (follow-up to #6792) (merged 2026-10-06)
+- [nesquena/hermes-webui#8040](https://github.com/nesquena/hermes-webui/pull/8040) — fix(updates): show experimental release notices for Docker installs (merged 2026-10-06)
+- [nesquena/hermes-webui#6923](https://github.com/nesquena/hermes-webui/pull/6923) — fix(renderer): bound MEDIA token suffixes (merged 2026-10-01)
+- [nesquena/hermes-webui#6621](https://github.com/nesquena/hermes-webui/pull/6621) — fix(chat): prevent first response jump from snapping back (merged 2026-08-14)
+- [nesquena/hermes-webui#6307](https://github.com/nesquena/hermes-webui/pull/6307) — fix: recover deleted session workspaces (merged 2026-07-29)
+- [nesquena/hermes-webui#6092](https://github.com/nesquena/hermes-webui/pull/6092) — fix: block stale Agent runtime after source updates (merged 2026-07-16)
+- [nesquena/hermes-webui#5926](https://github.com/nesquena/hermes-webui/pull/5926) — fix(sessions): cascade delegated subagents on parent deletion (merged 2026-07-14)
+<!-- AUTO:MERGED END -->
 
 ### 經由其他實作採用或保留 Credit Adopted or Credited
 
@@ -29,11 +45,21 @@
 
 ### 目前仍開啟的投稿 Open Submissions
 
-- [nesquena/hermes-webui#6923](https://github.com/nesquena/hermes-webui/pull/6923) — 限制 `MEDIA:` 附件 Token 的邊界，避免 Markdown 結尾符號及句尾標點被誤當成檔案路徑。目前 Open，Collaborator 已要求修改。
-- [nesquena/hermes-webui#6713](https://github.com/nesquena/hermes-webui/pull/6713) — 依實際尺寸定位大型 Project Picker，並在空間不足時加入內部捲動，使其維持在 Viewport 內。目前 Open，Collaborator 已要求修改。
-- [nesquena/hermes-webui#6423](https://github.com/nesquena/hermes-webui/pull/6423) — 隔離不同 New Session 之間尚未送出的文字與瀏覽器暫存檔案，同時保留轉換期間的輸入。目前 Open，Collaborator 已要求修改。
-- [NousResearch/hermes-agent#82451](https://github.com/NousResearch/hermes-agent/pull/82451) — 避免新版壓縮模組搭配舊版 `SessionDB` 時，Context Compression 看似執行卻完全沒有壓縮。目前 Open，尚無正式 Review Decision。
-- [NousResearch/hermes-agent#72413](https://github.com/NousResearch/hermes-agent/pull/72413) — 避免過期的 Credential Pool Runtime 在寫入 Metadata 時覆蓋磁碟上較新的優先順序。目前 Open，尚無正式 Review Decision。
+<!-- AUTO:OPEN START -->
+*目前開啟 11 筆 · Open upstream PRs 11*
+
+- [nesquena/hermes-webui#9334](https://github.com/nesquena/hermes-webui/pull/9334) — fix(composer): keep typed input with its own chat across a New Chat handoff (opened 2026-11-24)
+- [NousResearch/hermes-agent#158599](https://github.com/NousResearch/hermes-agent/pull/158599) — fix(webapp): default the browser file picker to multiple selection (opened 2026-11-21)
+- [NousResearch/hermes-agent#148713](https://github.com/NousResearch/hermes-agent/pull/148713) — fix(sessions): prune a lease whose owner is proven dead, not "unknowable" (opened 2026-11-04)
+- [NousResearch/hermes-agent#146305](https://github.com/NousResearch/hermes-agent/pull/146305) — fix(desktop): delete a conversation whose runtime the gateway already reaped (opened 2026-10-29)
+- [nesquena/hermes-webui#7898](https://github.com/nesquena/hermes-webui/pull/7898) — feat(settings): opt-in to start a new chat when deleting the open conversation (opened 2026-09-29)
+- [nesquena/hermes-webui#7896](https://github.com/nesquena/hermes-webui/pull/7896) — feat: run /review in the WebUI via the shared review engine (opened 2026-09-29)
+- [nesquena/hermes-webui#7894](https://github.com/nesquena/hermes-webui/pull/7894) — fix: require self-contained final replies in the WebUI progress guidance (opened 2026-09-29)
+- [nesquena/hermes-webui#7892](https://github.com/nesquena/hermes-webui/pull/7892) — feat: run /refine in the WebUI via the shared review fork (opened 2026-09-29)
+- [nesquena/hermes-webui#7824](https://github.com/nesquena/hermes-webui/pull/7824) — feat(sidebar): middle-click the + opens a new conversation in a background tab (opened 2026-09-25)
+- [NousResearch/hermes-agent#82451](https://github.com/NousResearch/hermes-agent/pull/82451) — fix(compression): prevent no-op compression with legacy SessionDB (opened 2026-08-09)
+- [nesquena/hermes-webui#6423](https://github.com/nesquena/hermes-webui/pull/6423) — fix(composer): isolate staged input across new sessions (opened 2026-07-22)
+<!-- AUTO:OPEN END -->
 
 ## 工作原則 Working Principles
 
@@ -45,3 +71,7 @@
 ## 目前興趣 Current Interests
 
 GitHub 工作流程 · Windows／WSL 自動化 · 資料工程 · AI Agent 工具 · 可靠性與測試隔離
+
+<!-- AUTO:FOOTER START -->
+*Last refreshed: 2026-12-11 20:38（UTC+8）· 本頁清單由 [GitHub Actions](https://github.com/pxxD1998/pxxD1998/actions/workflows/refresh-profile.yml) 每日自動更新*
+<!-- AUTO:FOOTER END -->
