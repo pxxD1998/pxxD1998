@@ -8,7 +8,7 @@
 
 兩個可以直接打開來玩的：[PC Build Planner](https://pxxd1998.github.io/pc-build-planner/)（台灣 PC 零件選購與估價）、[繁中報價工具](https://pxxd1998.github.io/ecoco-ai-quote-tool-20260702/)（計算、本機歷史、列印 PDF）
 
-目前開放軟體工程與 IT 職缺。聯絡：GitHub [@pxxD1998](https://github.com/pxxD1998)（issue 或 discussion 都可以）。
+目前開放軟體工程與 IT 職缺。
 
 ## 精選專案 Selected Projects
 
