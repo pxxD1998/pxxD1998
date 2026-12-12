@@ -55,6 +55,7 @@
 
 *目前開啟 11 筆 · Open upstream PRs 11*
 
+- [NousResearch/hermes-agent#168180](https://github.com/NousResearch/hermes-agent/pull/168180) — fix(desktop): save a blob: image in the renderer, not the IPC bridge (opened 2026-12-11)
 - [nesquena/hermes-webui#9334](https://github.com/nesquena/hermes-webui/pull/9334) — fix(composer): keep typed input with its own chat across a New Chat handoff (opened 2026-11-24)
 - [NousResearch/hermes-agent#158599](https://github.com/NousResearch/hermes-agent/pull/158599) — fix(webapp): default the browser file picker to multiple selection (opened 2026-11-21)
 - [NousResearch/hermes-agent#148713](https://github.com/NousResearch/hermes-agent/pull/148713) — fix(sessions): prune a lease whose owner is proven dead, not "unknowable" (opened 2026-11-04)
@@ -64,7 +65,6 @@
 - [nesquena/hermes-webui#7894](https://github.com/nesquena/hermes-webui/pull/7894) — fix: require self-contained final replies in the WebUI progress guidance (opened 2026-09-29)
 - [nesquena/hermes-webui#7892](https://github.com/nesquena/hermes-webui/pull/7892) — feat: run /refine in the WebUI via the shared review fork (opened 2026-09-29)
 - [nesquena/hermes-webui#7824](https://github.com/nesquena/hermes-webui/pull/7824) — feat(sidebar): middle-click the + opens a new conversation in a background tab (opened 2026-09-25)
-- [NousResearch/hermes-agent#82451](https://github.com/NousResearch/hermes-agent/pull/82451) — fix(compression): prevent no-op compression with legacy SessionDB (opened 2026-08-09)
 - [nesquena/hermes-webui#6423](https://github.com/nesquena/hermes-webui/pull/6423) — fix(composer): isolate staged input across new sessions (opened 2026-07-22)
 
 </details>
@@ -82,5 +82,5 @@
 GitHub 工作流程 · Windows／WSL 自動化 · 資料工程 · AI Agent 工具 · 可靠性與測試隔離
 
 <!-- AUTO:FOOTER START -->
-*Last refreshed: 2026-12-11 22:04（UTC+8）· 本頁清單由 [GitHub Actions](https://github.com/pxxD1998/pxxD1998/actions/workflows/refresh-profile.yml) 每日自動更新*
+*Last refreshed: 2026-12-12 20:22（UTC+8）· 本頁清單由 [GitHub Actions](https://github.com/pxxD1998/pxxD1998/actions/workflows/refresh-profile.yml) 每日自動更新*
 <!-- AUTO:FOOTER END -->
