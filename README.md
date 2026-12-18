@@ -55,12 +55,12 @@
 
 *目前開啟 12 筆 · Open upstream PRs 12*
 
+- [NousResearch/hermes-agent#171854](https://github.com/NousResearch/hermes-agent/pull/171854) — fix(agent): treat an explicit default device as the same terminal batch call (opened 2026-12-17)
+- [NousResearch/hermes-agent#171790](https://github.com/NousResearch/hermes-agent/pull/171790) — fix(skills-guard): treat os.open() write flags as a write, not a credential read (opened 2026-12-17)
+- [NousResearch/hermes-agent#171765](https://github.com/NousResearch/hermes-agent/pull/171765) — fix(desktop): stop naming a missing main as the repo's default branch (opened 2026-12-17)
 - [NousResearch/hermes-agent#169318](https://github.com/NousResearch/hermes-agent/pull/169318) — fix(cli): let an empty profile describe --text clear the description (opened 2026-12-13)
 - [NousResearch/hermes-agent#168180](https://github.com/NousResearch/hermes-agent/pull/168180) — fix(desktop): save a blob: image in the renderer, not the IPC bridge (opened 2026-12-11)
 - [nesquena/hermes-webui#9334](https://github.com/nesquena/hermes-webui/pull/9334) — fix(composer): keep typed input with its own chat across a New Chat handoff (opened 2026-11-24)
-- [NousResearch/hermes-agent#158599](https://github.com/NousResearch/hermes-agent/pull/158599) — fix(webapp): default the browser file picker to multiple selection (opened 2026-11-21)
-- [NousResearch/hermes-agent#148713](https://github.com/NousResearch/hermes-agent/pull/148713) — fix(sessions): prune a lease whose owner is proven dead, not "unknowable" (opened 2026-11-04)
-- [NousResearch/hermes-agent#146305](https://github.com/NousResearch/hermes-agent/pull/146305) — fix(desktop): delete a conversation whose runtime the gateway already reaped (opened 2026-10-29)
 - [nesquena/hermes-webui#7898](https://github.com/nesquena/hermes-webui/pull/7898) — feat(settings): opt-in to start a new chat when deleting the open conversation (opened 2026-09-29)
 - [nesquena/hermes-webui#7896](https://github.com/nesquena/hermes-webui/pull/7896) — feat: run /review in the WebUI via the shared review engine (opened 2026-09-29)
 - [nesquena/hermes-webui#7894](https://github.com/nesquena/hermes-webui/pull/7894) — fix: require self-contained final replies in the WebUI progress guidance (opened 2026-09-29)
@@ -83,5 +83,5 @@
 GitHub 工作流程 · Windows／WSL 自動化 · 資料工程 · AI Agent 工具 · 可靠性與測試隔離
 
 <!-- AUTO:FOOTER START -->
-*Last refreshed: 2026-12-14 18:52（UTC+8）· 本頁清單由 [GitHub Actions](https://github.com/pxxD1998/pxxD1998/actions/workflows/refresh-profile.yml) 每日自動更新*
+*Last refreshed: 2026-12-18 10:30（UTC+8）· 本頁清單由 [GitHub Actions](https://github.com/pxxD1998/pxxD1998/actions/workflows/refresh-profile.yml) 每日自動更新*
 <!-- AUTO:FOOTER END -->
