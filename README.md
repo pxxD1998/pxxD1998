@@ -55,8 +55,8 @@
 
 *目前開啟 12 筆 · Open upstream PRs 12*
 
+- [NousResearch/hermes-agent#173676](https://github.com/NousResearch/hermes-agent/pull/173676) — fix(desktop): drop hidden rows' reasoning and tool parts from the hydrated transcript (opened 2026-12-20)
 - [NousResearch/hermes-agent#171854](https://github.com/NousResearch/hermes-agent/pull/171854) — fix(agent): treat an explicit default device as the same terminal batch call (opened 2026-12-17)
-- [NousResearch/hermes-agent#171790](https://github.com/NousResearch/hermes-agent/pull/171790) — fix(skills-guard): treat os.open() write flags as a write, not a credential read (opened 2026-12-17)
 - [NousResearch/hermes-agent#171765](https://github.com/NousResearch/hermes-agent/pull/171765) — fix(desktop): stop naming a missing main as the repo's default branch (opened 2026-12-17)
 - [NousResearch/hermes-agent#169318](https://github.com/NousResearch/hermes-agent/pull/169318) — fix(cli): let an empty profile describe --text clear the description (opened 2026-12-13)
 - [NousResearch/hermes-agent#168180](https://github.com/NousResearch/hermes-agent/pull/168180) — fix(desktop): save a blob: image in the renderer, not the IPC bridge (opened 2026-12-11)
@@ -83,5 +83,5 @@
 GitHub 工作流程 · Windows／WSL 自動化 · 資料工程 · AI Agent 工具 · 可靠性與測試隔離
 
 <!-- AUTO:FOOTER START -->
-*Last refreshed: 2026-12-18 10:30（UTC+8）· 本頁清單由 [GitHub Actions](https://github.com/pxxD1998/pxxD1998/actions/workflows/refresh-profile.yml) 每日自動更新*
+*Last refreshed: 2026-12-21 10:22（UTC+8）· 本頁清單由 [GitHub Actions](https://github.com/pxxD1998/pxxD1998/actions/workflows/refresh-profile.yml) 每日自動更新*
 <!-- AUTO:FOOTER END -->
